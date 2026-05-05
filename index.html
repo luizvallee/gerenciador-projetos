@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orçamento de Projetos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Orçamento de Projetos</h1>
+    <p>Gerencie projetos e calcule o investimento total do seu projeto</p>
+
+    <!-- Formulário -->
+    <div class="card">
+      <div class="grid">
+        <input id="nome" class="full" type="text" placeholder="Nome do projeto">
+
+        <select id="prazo" required>
+          <option value="">Prazo desejado</option>
+          <option value="1.4">1 a 3 dias</option>
+          <option value="1.1">3 a 5 dias</option>
+          <option value="1">1 semana</option>
+        </select>
+
+        <select id="servico" required>
+          <option value="">Escolha um serviço</option>
+          <option value="50" data-estimativa="1 dia">HTML - R$ 50,00 (1 dia)</option>
+          <option value="60" data-estimativa="1 dia">CSS - R$ 60,00 (1 dia)</option>
+          <option value="70" data-estimativa="2 dias">JavaScript - R$ 70,00 (2 dias)</option>
+          <option value="110" data-estimativa="2 dias">HTML + CSS - R$ 110,00 (2 dias)</option>
+          <option value="120" data-estimativa="3 dias">HTML + JS - R$ 120,00 (3 dias)</option>
+          <option value="130" data-estimativa="3 dias">CSS + JS - R$ 130,00 (3 dias)</option>
+          <option value="180" data-estimativa="5 dias">HTML + CSS + JS - R$ 180,00 (5 dias)</option>
+        </select>
+
+        <button class="full" onclick="addTask()">+ Adicionar Projeto</button>
+      </div>
+    </div>
+
+    <!-- Lista -->
+    <div class="card">
+      <h2>Projetos Cadastrados</h2>
+      <div id="lista">
+        <div class="empty">Nenhum projeto adicionado</div>
+      </div>
+    </div>
+
+    <!-- Total -->
+    <div class="card total-box">
+      <div>
+        <small>INVESTIMENTO TOTAL</small>
+        <div class="valor" id="total">R$ 0,00</div>
+        <p id="contador">0 projetos cadastrados</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

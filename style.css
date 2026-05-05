@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #081229, #101b3d, #1d1b4b);
+  color: white;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+}
+
+p {
+  text-align: center;
+  color: #cbd5e1;
+  margin: 12px 0 35px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 35px;
+  backdrop-filter: blur(10px);
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 18px;
+}
+
+input,
+select,
+button {
+  padding: 18px;
+  border: none;
+  border-radius: 16px;
+  font-size: 1rem;
+}
+
+input,
+select {
+  background: #24324d;
+  color: white;
+}
+
+input::placeholder {
+  color: #94a3b8;
+  opacity: 0.6;
+}
+
+select:invalid {
+  color: #94a3b8;
+  opacity: 0.6;
+}
+
+select option {
+  color: white;
+  background: #24324d;
+}
+
+select option:first-child {
+  color: #94a3b8;
+}
+
+button {
+  background: white;
+  color: #111827;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.full {
+  grid-column: span 3;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #24324d;
+  padding: 22px;
+  border-radius: 18px;
+  margin-top: 18px;
+  gap: 15px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.edit {
+  background: #3b82f6;
+  color: white;
+  padding: 10px 18px;
+}
+
+.edit:hover {
+  background: #2563eb;
+}
+
+.task small {
+  color: #94a3b8;
+}
+
+.del {
+  background: #ef4444;
+  color: white;
+  padding: 10px 18px;
+}
+
+.empty {
+  text-align: center;
+  color: #94a3b8;
+  padding: 30px;
+}
+
+.total-box {
+  text-align: center;
+}
+
+.valor {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+small {
+  color: #94a3b8;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full {
+    grid-column: span 1;
+  }
+
+  .task {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
